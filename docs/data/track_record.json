@@ -989,81 +989,216 @@
       "podium_hits": 1,
       "winner_probability": 0.004,
       "winner_log_loss": 5.521460917862246
+    },
+    {
+      "season": 2026,
+      "round": 21,
+      "race_name": "Las Vegas Grand Prix",
+      "date": "2026-11-22",
+      "view": "post_quali",
+      "predicted_at": "2026-11-21T23:59:59.845769+00:00",
+      "model": "lambdarank + grid anchor",
+      "predicted_winner": "antonelli",
+      "actual_winner": "max_verstappen",
+      "top1_correct": 0,
+      "podium_hits": 1,
+      "winner_probability": 0.2514,
+      "winner_log_loss": 1.38070998282599
+    },
+    {
+      "season": 2026,
+      "round": 21,
+      "race_name": "Las Vegas Grand Prix",
+      "date": "2026-11-22",
+      "view": "post_quali",
+      "predicted_at": "2026-11-21T23:59:59.845769+00:00",
+      "model": "plackett-luce + grid anchor",
+      "predicted_winner": "antonelli",
+      "actual_winner": "max_verstappen",
+      "top1_correct": 0,
+      "podium_hits": 1,
+      "winner_probability": 0.2182,
+      "winner_log_loss": 1.5223432055831665
+    },
+    {
+      "season": 2026,
+      "round": 21,
+      "race_name": "Las Vegas Grand Prix",
+      "date": "2026-11-22",
+      "view": "post_quali",
+      "predicted_at": "2026-11-21T23:59:59.845769+00:00",
+      "model": "lightgbm: lambdarank",
+      "predicted_winner": "antonelli",
+      "actual_winner": "max_verstappen",
+      "top1_correct": 0,
+      "podium_hits": 1,
+      "winner_probability": 0.285,
+      "winner_log_loss": 1.2552660987134867
+    },
+    {
+      "season": 2026,
+      "round": 21,
+      "race_name": "Las Vegas Grand Prix",
+      "date": "2026-11-22",
+      "view": "post_quali",
+      "predicted_at": "2026-11-21T23:59:59.845769+00:00",
+      "model": "original: MLP",
+      "predicted_winner": "max_verstappen",
+      "actual_winner": "max_verstappen",
+      "top1_correct": 1,
+      "podium_hits": 1,
+      "winner_probability": 0.9994,
+      "winner_log_loss": 0.0006001800720324606
+    },
+    {
+      "season": 2026,
+      "round": 21,
+      "race_name": "Las Vegas Grand Prix",
+      "date": "2026-11-22",
+      "view": "post_quali",
+      "predicted_at": "2026-11-21T23:59:59.845769+00:00",
+      "model": "llm: gemini",
+      "predicted_winner": "antonelli",
+      "actual_winner": "max_verstappen",
+      "top1_correct": 0,
+      "podium_hits": 1,
+      "winner_probability": 0.2182,
+      "winner_log_loss": 1.5223432055831665
+    },
+    {
+      "season": 2026,
+      "round": 21,
+      "race_name": "Las Vegas Grand Prix",
+      "date": "2026-11-22",
+      "view": "pre_quali",
+      "predicted_at": "2026-11-17T15:35:31.956271+00:00",
+      "model": "lightgbm: lambdarank",
+      "predicted_winner": "antonelli",
+      "actual_winner": "max_verstappen",
+      "top1_correct": 0,
+      "podium_hits": 1,
+      "winner_probability": 0.1663,
+      "winner_log_loss": 1.793961892783255
+    },
+    {
+      "season": 2026,
+      "round": 21,
+      "race_name": "Las Vegas Grand Prix",
+      "date": "2026-11-22",
+      "view": "pre_quali",
+      "predicted_at": "2026-11-17T15:35:31.956271+00:00",
+      "model": "plackett-luce",
+      "predicted_winner": "antonelli",
+      "actual_winner": "max_verstappen",
+      "top1_correct": 0,
+      "podium_hits": 1,
+      "winner_probability": 0.1884,
+      "winner_log_loss": 1.6691879168398742
+    },
+    {
+      "season": 2026,
+      "round": 21,
+      "race_name": "Las Vegas Grand Prix",
+      "date": "2026-11-22",
+      "view": "pre_quali",
+      "predicted_at": "2026-11-17T15:35:31.956271+00:00",
+      "model": "original: MLP",
+      "predicted_winner": "max_verstappen",
+      "actual_winner": "max_verstappen",
+      "top1_correct": 1,
+      "podium_hits": 1,
+      "winner_probability": 0.9638,
+      "winner_log_loss": 0.036871474775904696
+    },
+    {
+      "season": 2026,
+      "round": 21,
+      "race_name": "Las Vegas Grand Prix",
+      "date": "2026-11-22",
+      "view": "pre_quali",
+      "predicted_at": "2026-11-17T15:35:31.956271+00:00",
+      "model": "llm: gemini",
+      "predicted_winner": "max_verstappen",
+      "actual_winner": "max_verstappen",
+      "top1_correct": 1,
+      "podium_hits": 1,
+      "winner_probability": 0.5932,
+      "winner_log_loss": 0.5222236687183601
     }
   ],
-  "updated_at": "2026-11-17T15:33:06.629920+00:00",
+  "updated_at": "2026-11-24T16:58:50.540226+00:00",
   "summary": [
     {
       "model": "lambdarank + grid anchor",
       "view": "post_quali",
-      "races": 6,
-      "top1_accuracy": 0.5,
-      "podium_hits_per_race": 2.0,
-      "winner_log_loss": 1.688
+      "races": 7,
+      "top1_accuracy": 0.4286,
+      "podium_hits_per_race": 1.857,
+      "winner_log_loss": 1.644
+    },
+    {
+      "model": "original: MLP",
+      "view": "post_quali",
+      "races": 7,
+      "top1_accuracy": 0.4286,
+      "podium_hits_per_race": 1.571,
+      "winner_log_loss": 6.061
     },
     {
       "model": "plackett-luce + grid anchor",
       "view": "post_quali",
-      "races": 6,
-      "top1_accuracy": 0.5,
-      "podium_hits_per_race": 1.667,
-      "winner_log_loss": 1.719
-    },
-    {
-      "model": "llm: gemini",
-      "view": "post_quali",
-      "races": 6,
-      "top1_accuracy": 0.3333,
-      "podium_hits_per_race": 1.667,
-      "winner_log_loss": 2.189
+      "races": 7,
+      "top1_accuracy": 0.4286,
+      "podium_hits_per_race": 1.571,
+      "winner_log_loss": 1.691
     },
     {
       "model": "llm: gemini",
       "view": "pre_quali",
-      "races": 9,
-      "top1_accuracy": 0.3333,
-      "podium_hits_per_race": 1.444,
-      "winner_log_loss": 2.744
+      "races": 10,
+      "top1_accuracy": 0.4,
+      "podium_hits_per_race": 1.4,
+      "winner_log_loss": 2.522
     },
     {
       "model": "original: MLP",
+      "view": "pre_quali",
+      "races": 10,
+      "top1_accuracy": 0.3,
+      "podium_hits_per_race": 1.7,
+      "winner_log_loss": 5.681
+    },
+    {
+      "model": "llm: gemini",
       "view": "post_quali",
-      "races": 6,
-      "top1_accuracy": 0.3333,
-      "podium_hits_per_race": 1.667,
-      "winner_log_loss": 7.071
+      "races": 7,
+      "top1_accuracy": 0.2857,
+      "podium_hits_per_race": 1.571,
+      "winner_log_loss": 2.094
     },
     {
       "model": "lightgbm: lambdarank",
       "view": "pre_quali",
-      "races": 9,
-      "top1_accuracy": 0.2222,
-      "podium_hits_per_race": 1.444,
-      "winner_log_loss": 2.265
-    },
-    {
-      "model": "original: MLP",
-      "view": "pre_quali",
-      "races": 9,
-      "top1_accuracy": 0.2222,
-      "podium_hits_per_race": 1.778,
-      "winner_log_loss": 6.308
+      "races": 10,
+      "top1_accuracy": 0.2,
+      "podium_hits_per_race": 1.4,
+      "winner_log_loss": 2.218
     },
     {
       "model": "plackett-luce",
       "view": "pre_quali",
-      "races": 9,
-      "top1_accuracy": 0.2222,
-      "podium_hits_per_race": 1.556,
-      "winner_log_loss": 2.161
+      "races": 10,
+      "top1_accuracy": 0.2,
+      "podium_hits_per_race": 1.5,
+      "winner_log_loss": 2.112
     },
     {
       "model": "lightgbm: lambdarank",
       "view": "post_quali",
-      "races": 6,
-      "top1_accuracy": 0.1667,
-      "podium_hits_per_race": 2.0,
-      "winner_log_loss": 1.876
+      "races": 7,
+      "top1_accuracy": 0.1429,
+      "podium_hits_per_race": 1.857,
+      "winner_log_loss": 1.787
     }
   ]
 }
