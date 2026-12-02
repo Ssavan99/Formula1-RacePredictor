@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-11-24T16:58:49.543932+00:00",
-  "rows": 5567,
-  "races": 273,
+  "updated_at": "2026-12-02T01:14:55.735720+00:00",
+  "rows": 5589,
+  "races": 274,
   "last_race": {
     "season": 2026,
-    "round": 21,
-    "name": "Las Vegas Grand Prix",
-    "date": "2026-11-22"
+    "round": 22,
+    "name": "Qatar Grand Prix",
+    "date": "2026-11-29"
   },
   "jolpica_requests": 12,
   "weather_requests": 2

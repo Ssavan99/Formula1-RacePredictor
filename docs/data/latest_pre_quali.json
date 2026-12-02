@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-11-24T16:58:54.053273+00:00",
+  "generated_at": "2026-12-02T01:14:59.282019+00:00",
   "view": "pre_quali",
   "race": {
     "season": 2026,
-    "round": 22,
-    "name": "Qatar Grand Prix",
-    "date": "2026-11-29",
-    "circuit": "losail"
+    "round": 23,
+    "name": "Abu Dhabi Grand Prix",
+    "date": "2026-12-06",
+    "circuit": "yas_marina"
   },
   "weather": {
-    "weather_temp_max": 23.8,
+    "weather_temp_max": 26.7,
     "weather_precipitation": 0.0,
-    "weather_windspeed_max": 5.4,
+    "weather_windspeed_max": 14.4,
     "weather_is_wet": 0.0
   },
   "predictions": [
@@ -23,109 +23,109 @@
           "position": 1,
           "driver_id": "antonelli",
           "constructor_id": "mercedes",
-          "win_probability": 0.3087
+          "win_probability": 0.3209
         },
         {
           "position": 2,
           "driver_id": "max_verstappen",
           "constructor_id": "red_bull",
-          "win_probability": 0.1891
+          "win_probability": 0.1657
         },
         {
           "position": 3,
           "driver_id": "norris",
           "constructor_id": "mclaren",
-          "win_probability": 0.0953
+          "win_probability": 0.0891
         },
         {
           "position": 4,
-          "driver_id": "hamilton",
-          "constructor_id": "ferrari",
-          "win_probability": 0.0915
+          "driver_id": "russell",
+          "constructor_id": "mercedes",
+          "win_probability": 0.0858
         },
         {
           "position": 5,
-          "driver_id": "russell",
-          "constructor_id": "mercedes",
-          "win_probability": 0.0838
+          "driver_id": "hamilton",
+          "constructor_id": "ferrari",
+          "win_probability": 0.0672
         },
         {
           "position": 6,
           "driver_id": "leclerc",
           "constructor_id": "ferrari",
-          "win_probability": 0.0462
+          "win_probability": 0.0656
         },
         {
           "position": 7,
           "driver_id": "piastri",
           "constructor_id": "mclaren",
-          "win_probability": 0.0451
+          "win_probability": 0.0553
         },
         {
           "position": 8,
           "driver_id": "hadjar",
           "constructor_id": "red_bull",
-          "win_probability": 0.0371
+          "win_probability": 0.0411
         },
         {
           "position": 9,
-          "driver_id": "gasly",
-          "constructor_id": "alpine",
-          "win_probability": 0.0129
+          "driver_id": "lawson",
+          "constructor_id": "rb",
+          "win_probability": 0.0135
         },
         {
           "position": 10,
-          "driver_id": "lawson",
-          "constructor_id": "rb",
+          "driver_id": "colapinto",
+          "constructor_id": "alpine",
           "win_probability": 0.0122
         },
         {
           "position": 11,
-          "driver_id": "colapinto",
+          "driver_id": "gasly",
           "constructor_id": "alpine",
-          "win_probability": 0.0113
+          "win_probability": 0.011
         },
         {
           "position": 12,
-          "driver_id": "arvid_lindblad",
-          "constructor_id": "rb",
-          "win_probability": 0.0104
+          "driver_id": "bortoleto",
+          "constructor_id": "audi",
+          "win_probability": 0.0106
         },
         {
           "position": 13,
-          "driver_id": "hulkenberg",
-          "constructor_id": "audi",
-          "win_probability": 0.0087
+          "driver_id": "arvid_lindblad",
+          "constructor_id": "rb",
+          "win_probability": 0.0091
         },
         {
           "position": 14,
-          "driver_id": "bortoleto",
+          "driver_id": "hulkenberg",
           "constructor_id": "audi",
-          "win_probability": 0.0085
+          "win_probability": 0.0089
         },
         {
           "position": 15,
           "driver_id": "bearman",
           "constructor_id": "haas",
-          "win_probability": 0.0069
+          "win_probability": 0.008
         },
         {
           "position": 16,
-          "driver_id": "sainz",
-          "constructor_id": "williams",
-          "win_probability": 0.0056
+          "driver_id": "rafael_camara",
+          "constructor_id": "haas",
+          "win_probability": 0.0068
         },
         {
           "position": 17,
-          "driver_id": "rafael_camara",
-          "constructor_id": "haas",
-          "win_probability": 0.0056
+          "driver_id": "sainz",
+          "constructor_id": "williams",
+          "win_probability": 0.0064
         },
         {
           "position": 18,
           "driver_id": "albon",
           "constructor_id": "williams",
-          "win_probability": 0.0051
+          "win_probability": 0.0056
         },
         {
           "position": 19,
@@ -137,19 +137,19 @@
           "position": 20,
           "driver_id": "stroll",
           "constructor_id": "aston_martin",
-          "win_probability": 0.0039
+          "win_probability": 0.0043
         },
         {
           "position": 21,
           "driver_id": "bottas",
           "constructor_id": "cadillac",
-          "win_probability": 0.0039
+          "win_probability": 0.0043
         },
         {
           "position": 22,
           "driver_id": "perez",
           "constructor_id": "cadillac",
-          "win_probability": 0.0039
+          "win_probability": 0.0043
         }
       ]
     },
@@ -161,121 +161,121 @@
           "position": 1,
           "driver_id": "antonelli",
           "constructor_id": "mercedes",
-          "win_probability": 0.2016
+          "win_probability": 0.2266
         },
         {
           "position": 2,
           "driver_id": "max_verstappen",
           "constructor_id": "red_bull",
-          "win_probability": 0.1923
+          "win_probability": 0.1756
         },
         {
           "position": 3,
-          "driver_id": "norris",
-          "constructor_id": "mclaren",
-          "win_probability": 0.1018
+          "driver_id": "russell",
+          "constructor_id": "mercedes",
+          "win_probability": 0.1156
         },
         {
           "position": 4,
-          "driver_id": "russell",
-          "constructor_id": "mercedes",
-          "win_probability": 0.0998
+          "driver_id": "norris",
+          "constructor_id": "mclaren",
+          "win_probability": 0.0967
         },
         {
           "position": 5,
           "driver_id": "leclerc",
           "constructor_id": "ferrari",
-          "win_probability": 0.0819
+          "win_probability": 0.0832
         },
         {
           "position": 6,
           "driver_id": "hamilton",
           "constructor_id": "ferrari",
-          "win_probability": 0.081
+          "win_probability": 0.0815
         },
         {
           "position": 7,
-          "driver_id": "piastri",
-          "constructor_id": "mclaren",
-          "win_probability": 0.0462
+          "driver_id": "hadjar",
+          "constructor_id": "red_bull",
+          "win_probability": 0.0419
         },
         {
           "position": 8,
-          "driver_id": "hadjar",
-          "constructor_id": "red_bull",
-          "win_probability": 0.0433
+          "driver_id": "piastri",
+          "constructor_id": "mclaren",
+          "win_probability": 0.0408
         },
         {
           "position": 9,
           "driver_id": "gasly",
           "constructor_id": "alpine",
-          "win_probability": 0.0295
+          "win_probability": 0.0229
         },
         {
           "position": 10,
           "driver_id": "arvid_lindblad",
           "constructor_id": "rb",
-          "win_probability": 0.0256
+          "win_probability": 0.0203
         },
         {
           "position": 11,
           "driver_id": "lawson",
           "constructor_id": "rb",
-          "win_probability": 0.0191
+          "win_probability": 0.0176
         },
         {
           "position": 12,
           "driver_id": "colapinto",
           "constructor_id": "alpine",
-          "win_probability": 0.014
+          "win_probability": 0.0129
         },
         {
           "position": 13,
           "driver_id": "bortoleto",
           "constructor_id": "audi",
-          "win_probability": 0.0103
+          "win_probability": 0.0124
         },
         {
           "position": 14,
-          "driver_id": "alonso",
-          "constructor_id": "aston_martin",
-          "win_probability": 0.0095
+          "driver_id": "bearman",
+          "constructor_id": "haas",
+          "win_probability": 0.0091
         },
         {
           "position": 15,
           "driver_id": "sainz",
           "constructor_id": "williams",
-          "win_probability": 0.0092
+          "win_probability": 0.0087
         },
         {
           "position": 16,
-          "driver_id": "bearman",
-          "constructor_id": "haas",
-          "win_probability": 0.009
+          "driver_id": "hulkenberg",
+          "constructor_id": "audi",
+          "win_probability": 0.0084
         },
         {
           "position": 17,
-          "driver_id": "hulkenberg",
-          "constructor_id": "audi",
+          "driver_id": "rafael_camara",
+          "constructor_id": "haas",
           "win_probability": 0.0079
         },
         {
           "position": 18,
-          "driver_id": "rafael_camara",
-          "constructor_id": "haas",
-          "win_probability": 0.0069
+          "driver_id": "alonso",
+          "constructor_id": "aston_martin",
+          "win_probability": 0.0077
         },
         {
           "position": 19,
           "driver_id": "albon",
           "constructor_id": "williams",
-          "win_probability": 0.0067
+          "win_probability": 0.0068
         },
         {
           "position": 20,
           "driver_id": "stroll",
           "constructor_id": "aston_martin",
-          "win_probability": 0.0042
+          "win_probability": 0.0035
         },
         {
           "position": 21,
@@ -299,31 +299,31 @@
           "position": 1,
           "driver_id": "max_verstappen",
           "constructor_id": "red_bull",
-          "win_probability": 0.5015
+          "win_probability": 0.5149
         },
         {
           "position": 2,
-          "driver_id": "russell",
+          "driver_id": "antonelli",
           "constructor_id": "mercedes",
-          "win_probability": 0.4983
+          "win_probability": 0.4655
         },
         {
           "position": 3,
-          "driver_id": "antonelli",
-          "constructor_id": "mercedes",
-          "win_probability": 0.0002
+          "driver_id": "norris",
+          "constructor_id": "mclaren",
+          "win_probability": 0.0146
         },
         {
           "position": 4,
-          "driver_id": "norris",
-          "constructor_id": "mclaren",
-          "win_probability": 0.0
+          "driver_id": "russell",
+          "constructor_id": "mercedes",
+          "win_probability": 0.004
         },
         {
           "position": 5,
-          "driver_id": "hamilton",
-          "constructor_id": "ferrari",
-          "win_probability": 0.0
+          "driver_id": "piastri",
+          "constructor_id": "mclaren",
+          "win_probability": 0.001
         },
         {
           "position": 6,
@@ -339,14 +339,14 @@
         },
         {
           "position": 8,
-          "driver_id": "gasly",
-          "constructor_id": "alpine",
+          "driver_id": "hamilton",
+          "constructor_id": "ferrari",
           "win_probability": 0.0
         },
         {
           "position": 9,
-          "driver_id": "piastri",
-          "constructor_id": "mclaren",
+          "driver_id": "gasly",
+          "constructor_id": "alpine",
           "win_probability": 0.0
         },
         {
@@ -357,50 +357,50 @@
         },
         {
           "position": 11,
-          "driver_id": "arvid_lindblad",
-          "constructor_id": "rb",
-          "win_probability": 0.0
-        },
-        {
-          "position": 12,
-          "driver_id": "lawson",
-          "constructor_id": "rb",
-          "win_probability": 0.0
-        },
-        {
-          "position": 13,
-          "driver_id": "hulkenberg",
-          "constructor_id": "audi",
-          "win_probability": 0.0
-        },
-        {
-          "position": 14,
           "driver_id": "bearman",
           "constructor_id": "haas",
           "win_probability": 0.0
         },
         {
-          "position": 15,
+          "position": 12,
+          "driver_id": "arvid_lindblad",
+          "constructor_id": "rb",
+          "win_probability": 0.0
+        },
+        {
+          "position": 13,
+          "driver_id": "lawson",
+          "constructor_id": "rb",
+          "win_probability": 0.0
+        },
+        {
+          "position": 14,
           "driver_id": "sainz",
           "constructor_id": "williams",
           "win_probability": 0.0
         },
         {
+          "position": 15,
+          "driver_id": "hulkenberg",
+          "constructor_id": "audi",
+          "win_probability": 0.0
+        },
+        {
           "position": 16,
+          "driver_id": "rafael_camara",
+          "constructor_id": "haas",
+          "win_probability": 0.0
+        },
+        {
+          "position": 17,
           "driver_id": "bortoleto",
           "constructor_id": "audi",
           "win_probability": 0.0
         },
         {
-          "position": 17,
-          "driver_id": "bottas",
-          "constructor_id": "cadillac",
-          "win_probability": 0.0
-        },
-        {
           "position": 18,
-          "driver_id": "perez",
-          "constructor_id": "cadillac",
+          "driver_id": "alonso",
+          "constructor_id": "aston_martin",
           "win_probability": 0.0
         },
         {
@@ -411,20 +411,20 @@
         },
         {
           "position": 20,
-          "driver_id": "alonso",
-          "constructor_id": "aston_martin",
+          "driver_id": "albon",
+          "constructor_id": "williams",
           "win_probability": 0.0
         },
         {
           "position": 21,
-          "driver_id": "rafael_camara",
-          "constructor_id": "haas",
+          "driver_id": "bottas",
+          "constructor_id": "cadillac",
           "win_probability": 0.0
         },
         {
           "position": 22,
-          "driver_id": "albon",
-          "constructor_id": "williams",
+          "driver_id": "perez",
+          "constructor_id": "cadillac",
           "win_probability": 0.0
         }
       ]
@@ -435,135 +435,135 @@
       "ranking": [
         {
           "position": 1,
-          "driver_id": "albon",
-          "constructor_id": "williams",
-          "win_probability": 0.0455
+          "driver_id": "antonelli",
+          "constructor_id": "mercedes",
+          "win_probability": 0.5932
         },
         {
           "position": 2,
-          "driver_id": "alonso",
-          "constructor_id": "aston_martin",
-          "win_probability": 0.0455
+          "driver_id": "max_verstappen",
+          "constructor_id": "red_bull",
+          "win_probability": 0.2182
         },
         {
           "position": 3,
-          "driver_id": "antonelli",
-          "constructor_id": "mercedes",
-          "win_probability": 0.0455
+          "driver_id": "norris",
+          "constructor_id": "mclaren",
+          "win_probability": 0.0803
         },
         {
           "position": 4,
-          "driver_id": "arvid_lindblad",
-          "constructor_id": "rb",
-          "win_probability": 0.0455
+          "driver_id": "russell",
+          "constructor_id": "mercedes",
+          "win_probability": 0.0295
         },
         {
           "position": 5,
-          "driver_id": "bearman",
-          "constructor_id": "haas",
-          "win_probability": 0.0455
+          "driver_id": "hamilton",
+          "constructor_id": "ferrari",
+          "win_probability": 0.0109
         },
         {
           "position": 6,
-          "driver_id": "bortoleto",
-          "constructor_id": "audi",
-          "win_probability": 0.0455
+          "driver_id": "bearman",
+          "constructor_id": "haas",
+          "win_probability": 0.004
         },
         {
           "position": 7,
-          "driver_id": "bottas",
-          "constructor_id": "cadillac",
-          "win_probability": 0.0455
+          "driver_id": "alonso",
+          "constructor_id": "aston_martin",
+          "win_probability": 0.004
         },
         {
           "position": 8,
-          "driver_id": "colapinto",
-          "constructor_id": "alpine",
-          "win_probability": 0.0455
+          "driver_id": "albon",
+          "constructor_id": "williams",
+          "win_probability": 0.004
         },
         {
           "position": 9,
-          "driver_id": "gasly",
+          "driver_id": "colapinto",
           "constructor_id": "alpine",
-          "win_probability": 0.0455
+          "win_probability": 0.004
         },
         {
           "position": 10,
-          "driver_id": "hadjar",
-          "constructor_id": "red_bull",
-          "win_probability": 0.0455
+          "driver_id": "bottas",
+          "constructor_id": "cadillac",
+          "win_probability": 0.004
         },
         {
           "position": 11,
-          "driver_id": "hamilton",
-          "constructor_id": "ferrari",
-          "win_probability": 0.0455
+          "driver_id": "bortoleto",
+          "constructor_id": "audi",
+          "win_probability": 0.004
         },
         {
           "position": 12,
-          "driver_id": "hulkenberg",
-          "constructor_id": "audi",
-          "win_probability": 0.0455
+          "driver_id": "gasly",
+          "constructor_id": "alpine",
+          "win_probability": 0.004
         },
         {
           "position": 13,
-          "driver_id": "lawson",
-          "constructor_id": "rb",
-          "win_probability": 0.0455
+          "driver_id": "hulkenberg",
+          "constructor_id": "audi",
+          "win_probability": 0.004
         },
         {
           "position": 14,
-          "driver_id": "leclerc",
-          "constructor_id": "ferrari",
-          "win_probability": 0.0455
+          "driver_id": "hadjar",
+          "constructor_id": "red_bull",
+          "win_probability": 0.004
         },
         {
           "position": 15,
-          "driver_id": "max_verstappen",
-          "constructor_id": "red_bull",
-          "win_probability": 0.0455
+          "driver_id": "leclerc",
+          "constructor_id": "ferrari",
+          "win_probability": 0.004
         },
         {
           "position": 16,
-          "driver_id": "norris",
-          "constructor_id": "mclaren",
-          "win_probability": 0.0455
+          "driver_id": "arvid_lindblad",
+          "constructor_id": "rb",
+          "win_probability": 0.004
         },
         {
           "position": 17,
-          "driver_id": "perez",
-          "constructor_id": "cadillac",
-          "win_probability": 0.0455
+          "driver_id": "lawson",
+          "constructor_id": "rb",
+          "win_probability": 0.004
         },
         {
           "position": 18,
-          "driver_id": "piastri",
-          "constructor_id": "mclaren",
-          "win_probability": 0.0455
+          "driver_id": "perez",
+          "constructor_id": "cadillac",
+          "win_probability": 0.004
         },
         {
           "position": 19,
-          "driver_id": "rafael_camara",
-          "constructor_id": "haas",
-          "win_probability": 0.0455
+          "driver_id": "piastri",
+          "constructor_id": "mclaren",
+          "win_probability": 0.004
         },
         {
           "position": 20,
-          "driver_id": "russell",
-          "constructor_id": "mercedes",
-          "win_probability": 0.0455
+          "driver_id": "rafael_camara",
+          "constructor_id": "haas",
+          "win_probability": 0.004
         },
         {
           "position": 21,
           "driver_id": "sainz",
           "constructor_id": "williams",
-          "win_probability": 0.0455
+          "win_probability": 0.004
         },
         {
           "position": 22,
           "driver_id": "stroll",
           "constructor_id": "aston_martin",
-          "win_probability": 0.0455
+          "win_probability": 0.004
         }
       ]
     }
@@ -577,115 +577,115 @@
           "position": 1,
           "driver_id": "antonelli",
           "constructor_id": "mercedes",
-          "win_probability": 0.2502
+          "win_probability": 0.2361
         },
         {
           "position": 2,
           "driver_id": "russell",
           "constructor_id": "mercedes",
-          "win_probability": 0.1581
+          "win_probability": 0.2088
         },
         {
           "position": 3,
           "driver_id": "max_verstappen",
           "constructor_id": "red_bull",
-          "win_probability": 0.1036
+          "win_probability": 0.1042
         },
         {
           "position": 4,
-          "driver_id": "hamilton",
-          "constructor_id": "ferrari",
-          "win_probability": 0.0919
+          "driver_id": "norris",
+          "constructor_id": "mclaren",
+          "win_probability": 0.0869
         },
         {
           "position": 5,
-          "driver_id": "norris",
+          "driver_id": "piastri",
           "constructor_id": "mclaren",
-          "win_probability": 0.0862
+          "win_probability": 0.0797
         },
         {
           "position": 6,
-          "driver_id": "piastri",
-          "constructor_id": "mclaren",
-          "win_probability": 0.0826
+          "driver_id": "leclerc",
+          "constructor_id": "ferrari",
+          "win_probability": 0.0708
         },
         {
           "position": 7,
-          "driver_id": "leclerc",
+          "driver_id": "hamilton",
           "constructor_id": "ferrari",
-          "win_probability": 0.0797
+          "win_probability": 0.0655
         },
         {
           "position": 8,
           "driver_id": "hadjar",
           "constructor_id": "red_bull",
-          "win_probability": 0.0416
+          "win_probability": 0.0418
         },
         {
           "position": 9,
-          "driver_id": "gasly",
-          "constructor_id": "alpine",
-          "win_probability": 0.0157
+          "driver_id": "lawson",
+          "constructor_id": "rb",
+          "win_probability": 0.0164
         },
         {
           "position": 10,
           "driver_id": "colapinto",
           "constructor_id": "alpine",
-          "win_probability": 0.0157
+          "win_probability": 0.0139
         },
         {
           "position": 11,
-          "driver_id": "lawson",
-          "constructor_id": "rb",
-          "win_probability": 0.0154
+          "driver_id": "gasly",
+          "constructor_id": "alpine",
+          "win_probability": 0.0136
         },
         {
           "position": 12,
           "driver_id": "arvid_lindblad",
           "constructor_id": "rb",
-          "win_probability": 0.0131
+          "win_probability": 0.0136
         },
         {
           "position": 13,
           "driver_id": "bortoleto",
           "constructor_id": "audi",
-          "win_probability": 0.0076
+          "win_probability": 0.0084
         },
         {
           "position": 14,
           "driver_id": "hulkenberg",
           "constructor_id": "audi",
-          "win_probability": 0.0074
+          "win_probability": 0.0075
         },
         {
           "position": 15,
           "driver_id": "bearman",
           "constructor_id": "haas",
-          "win_probability": 0.0073
+          "win_probability": 0.0074
         },
         {
           "position": 16,
-          "driver_id": "sainz",
-          "constructor_id": "williams",
-          "win_probability": 0.0046
+          "driver_id": "rafael_camara",
+          "constructor_id": "haas",
+          "win_probability": 0.0056
         },
         {
           "position": 17,
-          "driver_id": "rafael_camara",
-          "constructor_id": "haas",
-          "win_probability": 0.0044
+          "driver_id": "sainz",
+          "constructor_id": "williams",
+          "win_probability": 0.0048
         },
         {
           "position": 18,
           "driver_id": "albon",
           "constructor_id": "williams",
-          "win_probability": 0.004
+          "win_probability": 0.0038
         },
         {
           "position": 19,
           "driver_id": "alonso",
           "constructor_id": "aston_martin",
-          "win_probability": 0.0032
+          "win_probability": 0.0034
         },
         {
           "position": 20,
@@ -697,13 +697,13 @@
           "position": 21,
           "driver_id": "bottas",
           "constructor_id": "cadillac",
-          "win_probability": 0.0024
+          "win_probability": 0.0026
         },
         {
           "position": 22,
           "driver_id": "perez",
           "constructor_id": "cadillac",
-          "win_probability": 0.0024
+          "win_probability": 0.0026
         }
       ]
     },
@@ -715,121 +715,121 @@
           "position": 1,
           "driver_id": "antonelli",
           "constructor_id": "mercedes",
-          "win_probability": 0.2235
+          "win_probability": 0.2203
         },
         {
           "position": 2,
-          "driver_id": "max_verstappen",
-          "constructor_id": "red_bull",
-          "win_probability": 0.1921
+          "driver_id": "russell",
+          "constructor_id": "mercedes",
+          "win_probability": 0.1895
         },
         {
           "position": 3,
-          "driver_id": "russell",
-          "constructor_id": "mercedes",
-          "win_probability": 0.1376
+          "driver_id": "max_verstappen",
+          "constructor_id": "red_bull",
+          "win_probability": 0.172
         },
         {
           "position": 4,
           "driver_id": "leclerc",
           "constructor_id": "ferrari",
-          "win_probability": 0.0902
+          "win_probability": 0.0872
         },
         {
           "position": 5,
           "driver_id": "norris",
           "constructor_id": "mclaren",
-          "win_probability": 0.0838
+          "win_probability": 0.0746
         },
         {
           "position": 6,
           "driver_id": "hamilton",
           "constructor_id": "ferrari",
-          "win_probability": 0.0673
+          "win_probability": 0.0706
         },
         {
           "position": 7,
           "driver_id": "piastri",
           "constructor_id": "mclaren",
-          "win_probability": 0.0629
+          "win_probability": 0.0535
         },
         {
           "position": 8,
           "driver_id": "hadjar",
           "constructor_id": "red_bull",
-          "win_probability": 0.0363
+          "win_probability": 0.038
         },
         {
           "position": 9,
           "driver_id": "arvid_lindblad",
           "constructor_id": "rb",
-          "win_probability": 0.0238
+          "win_probability": 0.0185
         },
         {
           "position": 10,
           "driver_id": "gasly",
           "constructor_id": "alpine",
-          "win_probability": 0.0226
+          "win_probability": 0.0144
         },
         {
           "position": 11,
           "driver_id": "lawson",
           "constructor_id": "rb",
-          "win_probability": 0.0116
+          "win_probability": 0.0119
         },
         {
           "position": 12,
           "driver_id": "bortoleto",
           "constructor_id": "audi",
-          "win_probability": 0.0086
+          "win_probability": 0.0099
         },
         {
           "position": 13,
-          "driver_id": "bearman",
+          "driver_id": "rafael_camara",
           "constructor_id": "haas",
-          "win_probability": 0.0064
+          "win_probability": 0.0074
         },
         {
           "position": 14,
-          "driver_id": "colapinto",
-          "constructor_id": "alpine",
-          "win_probability": 0.0063
+          "driver_id": "bearman",
+          "constructor_id": "haas",
+          "win_probability": 0.0073
         },
         {
           "position": 15,
-          "driver_id": "rafael_camara",
-          "constructor_id": "haas",
-          "win_probability": 0.006
+          "driver_id": "colapinto",
+          "constructor_id": "alpine",
+          "win_probability": 0.0056
         },
         {
           "position": 16,
-          "driver_id": "alonso",
-          "constructor_id": "aston_martin",
-          "win_probability": 0.0058
+          "driver_id": "hulkenberg",
+          "constructor_id": "audi",
+          "win_probability": 0.0052
         },
         {
           "position": 17,
           "driver_id": "sainz",
           "constructor_id": "williams",
-          "win_probability": 0.0053
+          "win_probability": 0.0047
         },
         {
           "position": 18,
-          "driver_id": "hulkenberg",
-          "constructor_id": "audi",
-          "win_probability": 0.0048
+          "driver_id": "alonso",
+          "constructor_id": "aston_martin",
+          "win_probability": 0.0045
         },
         {
           "position": 19,
           "driver_id": "albon",
           "constructor_id": "williams",
-          "win_probability": 0.0036
+          "win_probability": 0.0038
         },
         {
           "position": 20,
           "driver_id": "stroll",
           "constructor_id": "aston_martin",
-          "win_probability": 0.0016
+          "win_probability": 0.0013
         },
         {
           "position": 21,

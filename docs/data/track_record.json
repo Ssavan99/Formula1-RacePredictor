@@ -1124,81 +1124,216 @@
       "podium_hits": 1,
       "winner_probability": 0.5932,
       "winner_log_loss": 0.5222236687183601
+    },
+    {
+      "season": 2026,
+      "round": 22,
+      "race_name": "Qatar Grand Prix",
+      "date": "2026-11-29",
+      "view": "post_quali",
+      "predicted_at": "2026-11-29T00:58:05.405968+00:00",
+      "model": "lambdarank + grid anchor",
+      "predicted_winner": "russell",
+      "actual_winner": "antonelli",
+      "top1_correct": 0,
+      "podium_hits": 2,
+      "winner_probability": 0.257,
+      "winner_log_loss": 1.3586791940869172
+    },
+    {
+      "season": 2026,
+      "round": 22,
+      "race_name": "Qatar Grand Prix",
+      "date": "2026-11-29",
+      "view": "post_quali",
+      "predicted_at": "2026-11-29T00:58:05.405968+00:00",
+      "model": "plackett-luce + grid anchor",
+      "predicted_winner": "russell",
+      "actual_winner": "antonelli",
+      "top1_correct": 0,
+      "podium_hits": 2,
+      "winner_probability": 0.2245,
+      "winner_log_loss": 1.493879571799828
+    },
+    {
+      "season": 2026,
+      "round": 22,
+      "race_name": "Qatar Grand Prix",
+      "date": "2026-11-29",
+      "view": "post_quali",
+      "predicted_at": "2026-11-29T00:58:05.405968+00:00",
+      "model": "lightgbm: lambdarank",
+      "predicted_winner": "antonelli",
+      "actual_winner": "antonelli",
+      "top1_correct": 1,
+      "podium_hits": 2,
+      "winner_probability": 0.3004,
+      "winner_log_loss": 1.2026403590921573
+    },
+    {
+      "season": 2026,
+      "round": 22,
+      "race_name": "Qatar Grand Prix",
+      "date": "2026-11-29",
+      "view": "post_quali",
+      "predicted_at": "2026-11-29T00:58:05.405968+00:00",
+      "model": "original: MLP",
+      "predicted_winner": "max_verstappen",
+      "actual_winner": "antonelli",
+      "top1_correct": 0,
+      "podium_hits": 2,
+      "winner_probability": 0.0026,
+      "winner_log_loss": 5.952243833954701
+    },
+    {
+      "season": 2026,
+      "round": 22,
+      "race_name": "Qatar Grand Prix",
+      "date": "2026-11-29",
+      "view": "post_quali",
+      "predicted_at": "2026-11-29T00:58:05.405968+00:00",
+      "model": "llm: gemini",
+      "predicted_winner": "antonelli",
+      "actual_winner": "antonelli",
+      "top1_correct": 1,
+      "podium_hits": 1,
+      "winner_probability": 0.5932,
+      "winner_log_loss": 0.5222236687183601
+    },
+    {
+      "season": 2026,
+      "round": 22,
+      "race_name": "Qatar Grand Prix",
+      "date": "2026-11-29",
+      "view": "pre_quali",
+      "predicted_at": "2026-11-24T16:58:54.053273+00:00",
+      "model": "lightgbm: lambdarank",
+      "predicted_winner": "antonelli",
+      "actual_winner": "antonelli",
+      "top1_correct": 1,
+      "podium_hits": 1,
+      "winner_probability": 0.3087,
+      "winner_log_loss": 1.1753853474740235
+    },
+    {
+      "season": 2026,
+      "round": 22,
+      "race_name": "Qatar Grand Prix",
+      "date": "2026-11-29",
+      "view": "pre_quali",
+      "predicted_at": "2026-11-24T16:58:54.053273+00:00",
+      "model": "plackett-luce",
+      "predicted_winner": "antonelli",
+      "actual_winner": "antonelli",
+      "top1_correct": 1,
+      "podium_hits": 1,
+      "winner_probability": 0.2016,
+      "winner_log_loss": 1.6014697427849236
+    },
+    {
+      "season": 2026,
+      "round": 22,
+      "race_name": "Qatar Grand Prix",
+      "date": "2026-11-29",
+      "view": "pre_quali",
+      "predicted_at": "2026-11-24T16:58:54.053273+00:00",
+      "model": "original: MLP",
+      "predicted_winner": "max_verstappen",
+      "actual_winner": "antonelli",
+      "top1_correct": 0,
+      "podium_hits": 2,
+      "winner_probability": 0.0002,
+      "winner_log_loss": 8.517193191416238
+    },
+    {
+      "season": 2026,
+      "round": 22,
+      "race_name": "Qatar Grand Prix",
+      "date": "2026-11-29",
+      "view": "pre_quali",
+      "predicted_at": "2026-11-24T16:58:54.053273+00:00",
+      "model": "llm: gemini",
+      "predicted_winner": "albon",
+      "actual_winner": "antonelli",
+      "top1_correct": 0,
+      "podium_hits": 1,
+      "winner_probability": 0.0455,
+      "winner_log_loss": 3.0900429530252325
     }
   ],
-  "updated_at": "2026-11-24T16:58:50.540226+00:00",
+  "updated_at": "2026-12-02T01:14:56.637604+00:00",
   "summary": [
     {
       "model": "lambdarank + grid anchor",
       "view": "post_quali",
-      "races": 7,
-      "top1_accuracy": 0.4286,
-      "podium_hits_per_race": 1.857,
-      "winner_log_loss": 1.644
+      "races": 8,
+      "top1_accuracy": 0.375,
+      "podium_hits_per_race": 1.875,
+      "winner_log_loss": 1.608
+    },
+    {
+      "model": "llm: gemini",
+      "view": "post_quali",
+      "races": 8,
+      "top1_accuracy": 0.375,
+      "podium_hits_per_race": 1.5,
+      "winner_log_loss": 1.897
     },
     {
       "model": "original: MLP",
       "view": "post_quali",
-      "races": 7,
-      "top1_accuracy": 0.4286,
-      "podium_hits_per_race": 1.571,
-      "winner_log_loss": 6.061
+      "races": 8,
+      "top1_accuracy": 0.375,
+      "podium_hits_per_race": 1.625,
+      "winner_log_loss": 6.047
     },
     {
       "model": "plackett-luce + grid anchor",
       "view": "post_quali",
-      "races": 7,
-      "top1_accuracy": 0.4286,
-      "podium_hits_per_race": 1.571,
-      "winner_log_loss": 1.691
+      "races": 8,
+      "top1_accuracy": 0.375,
+      "podium_hits_per_race": 1.625,
+      "winner_log_loss": 1.666
     },
     {
       "model": "llm: gemini",
       "view": "pre_quali",
-      "races": 10,
-      "top1_accuracy": 0.4,
-      "podium_hits_per_race": 1.4,
-      "winner_log_loss": 2.522
+      "races": 11,
+      "top1_accuracy": 0.3636,
+      "podium_hits_per_race": 1.364,
+      "winner_log_loss": 2.574
+    },
+    {
+      "model": "lightgbm: lambdarank",
+      "view": "pre_quali",
+      "races": 11,
+      "top1_accuracy": 0.2727,
+      "podium_hits_per_race": 1.364,
+      "winner_log_loss": 2.123
     },
     {
       "model": "original: MLP",
       "view": "pre_quali",
-      "races": 10,
-      "top1_accuracy": 0.3,
-      "podium_hits_per_race": 1.7,
-      "winner_log_loss": 5.681
-    },
-    {
-      "model": "llm: gemini",
-      "view": "post_quali",
-      "races": 7,
-      "top1_accuracy": 0.2857,
-      "podium_hits_per_race": 1.571,
-      "winner_log_loss": 2.094
-    },
-    {
-      "model": "lightgbm: lambdarank",
-      "view": "pre_quali",
-      "races": 10,
-      "top1_accuracy": 0.2,
-      "podium_hits_per_race": 1.4,
-      "winner_log_loss": 2.218
+      "races": 11,
+      "top1_accuracy": 0.2727,
+      "podium_hits_per_race": 1.727,
+      "winner_log_loss": 5.939
     },
     {
       "model": "plackett-luce",
       "view": "pre_quali",
-      "races": 10,
-      "top1_accuracy": 0.2,
-      "podium_hits_per_race": 1.5,
-      "winner_log_loss": 2.112
+      "races": 11,
+      "top1_accuracy": 0.2727,
+      "podium_hits_per_race": 1.455,
+      "winner_log_loss": 2.066
     },
     {
       "model": "lightgbm: lambdarank",
       "view": "post_quali",
-      "races": 7,
-      "top1_accuracy": 0.1429,
-      "podium_hits_per_race": 1.857,
-      "winner_log_loss": 1.787
+      "races": 8,
+      "top1_accuracy": 0.25,
+      "podium_hits_per_race": 1.875,
+      "winner_log_loss": 1.714
     }
   ]
 }
