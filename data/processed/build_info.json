@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-02T01:14:55.735720+00:00",
-  "rows": 5589,
-  "races": 274,
+  "updated_at": "2026-12-08T17:41:12.214027+00:00",
+  "rows": 5611,
+  "races": 275,
   "last_race": {
     "season": 2026,
-    "round": 22,
-    "name": "Qatar Grand Prix",
-    "date": "2026-11-29"
+    "round": 23,
+    "name": "Abu Dhabi Grand Prix",
+    "date": "2026-12-06"
   },
-  "jolpica_requests": 12,
-  "weather_requests": 2
+  "jolpica_requests": 14,
+  "weather_requests": 3
 }
