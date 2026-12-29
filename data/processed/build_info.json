@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T13:30:25.179128+00:00",
+  "updated_at": "2026-12-29T14:34:48.961168+00:00",
   "rows": 5611,
   "races": 275,
   "last_race": {
@@ -9,5 +9,5 @@
     "date": "2026-12-06"
   },
   "jolpica_requests": 14,
-  "weather_requests": 1
+  "weather_requests": 0
 }

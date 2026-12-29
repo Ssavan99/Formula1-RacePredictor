@@ -1396,7 +1396,7 @@
       "winner_log_loss": 1.5223432055831665
     }
   ],
-  "updated_at": "2026-12-22T13:30:25.527882+00:00",
+  "updated_at": "2026-12-29T14:34:49.450233+00:00",
   "summary": [
     {
       "model": "lambdarank + grid anchor",
